@@ -1,0 +1,2 @@
+RobotInfo[] robots
+FrontierInfo[] frontiers
